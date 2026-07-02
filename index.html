@@ -1,0 +1,535 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Ishan Jayawickrama's Tourism Business — bespoke inbound journeys through Sri Lanka. Culture, wildlife, beaches, tea country and more, crafted by local experts." />
+  <title>Ishan Jayawickrama's Tourism Business — Discover Sri Lanka</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌴</text></svg>" />
+</head>
+<body>
+  <!-- ===== Custom cursor ===== -->
+  <div class="cursor" data-cursor></div>
+  <div class="cursor-dot" data-cursor-dot></div>
+
+  <!-- ===== Preloader ===== -->
+  <div class="preloader" data-preloader>
+    <div class="preloader__inner">
+      <svg class="preloader__mark" viewBox="0 0 120 120" aria-hidden="true">
+        <path class="preloader__stroke" d="M60 8 C30 30 22 60 40 92 C50 78 56 70 60 52 C64 70 70 78 80 92 C98 60 90 30 60 8 Z" />
+      </svg>
+      <span class="preloader__text">Ayubowan<em>·</em>May you live long</span>
+    </div>
+  </div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="nav" data-nav>
+    <a href="#top" class="nav__brand" data-hover>
+      <span class="nav__leaf" aria-hidden="true">🌿</span>
+      <span class="nav__name">Ishan&nbsp;Jayawickrama<small>Sri Lanka · Inbound Journeys</small></span>
+    </a>
+    <nav class="nav__links" data-nav-links>
+      <a href="#discover" data-hover>Discover</a>
+      <a href="#experiences" data-hover>Experiences</a>
+      <a href="#destinations" data-hover>Destinations</a>
+      <a href="#journeys" data-hover>Journeys</a>
+      <a href="#voices" data-hover>Voices</a>
+      <a href="#contact" class="nav__cta" data-hover>Plan my trip</a>
+    </nav>
+    <button class="nav__burger" data-burger aria-label="Menu"><span></span><span></span></button>
+  </header>
+
+  <main id="top">
+    <!-- ===== Hero ===== -->
+    <section class="hero" id="hero">
+      <div class="hero__bg" data-parallax="0.25">
+        <div class="hero__layer hero__sky"></div>
+        <div class="hero__sun" data-float></div>
+        <!-- Layered illustrated Sri Lanka skyline: Sigiriya, temples, hills, palms, elephant (always renders) -->
+        <svg class="hero__scene" viewBox="0 0 1440 600" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+          <defs>
+            <linearGradient id="hills1" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#2f8f6f"/><stop offset="1" stop-color="#1f6f56"/>
+            </linearGradient>
+            <linearGradient id="hills2" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0" stop-color="#15654e"/><stop offset="1" stop-color="#0d4a39"/>
+            </linearGradient>
+            <!-- Reusable icons -->
+            <g id="dagoba">
+              <path d="M-42 0 L42 0 L38 -8 L-38 -8 Z M-36 -8 A36 36 0 0 1 36 -8 Z
+                       M-7 -44 L7 -44 L5 -56 L-5 -56 L4 -66 L-4 -66 L2 -86 L-2 -86 Z"/>
+            </g>
+            <g id="palm">
+              <path d="M-5 0 C -2 -45 8 -82 5 -116 L13 -116 C 17 -82 8 -45 6 0 Z"/>
+              <path d="M9 -118 C -20 -132 -50 -132 -74 -120 C -48 -128 -22 -126 9 -120 Z"/>
+              <path d="M9 -118 C 38 -132 68 -132 92 -120 C 66 -128 40 -126 9 -120 Z"/>
+              <path d="M9 -120 C -16 -142 -40 -148 -58 -150 C -38 -142 -14 -132 9 -122 Z"/>
+              <path d="M9 -120 C 34 -142 58 -148 76 -150 C 56 -142 32 -132 9 -122 Z"/>
+              <path d="M9 -122 C -4 -150 -14 -172 -16 -190 C -6 -168 4 -146 9 -124 Z"/>
+              <path d="M9 -122 C 22 -150 32 -172 34 -190 C 24 -168 14 -146 9 -124 Z"/>
+            </g>
+            <g id="elephant">
+              <path d="M18 -56 C 8 -50 8 -34 20 -30 C 28 -38 28 -50 24 -58 Z"/>
+              <path d="M-52 0 L-52 -30 C -56 -56 -42 -70 -18 -70 C 4 -70 20 -66 32 -60
+                       C 42 -68 56 -62 58 -50 C 60 -42 58 -33 56 -27 C 64 -25 72 -31 78 -23
+                       C 83 -14 76 -3 70 -6 C 73 -13 66 -18 58 -17 C 54 -15 52 -10 52 0
+                       L38 0 L38 -16 C 16 -12 -14 -12 -34 -16 L-34 0 Z"/>
+            </g>
+          </defs>
+
+          <!-- birds -->
+          <g class="hero__birds" fill="none" stroke="#0e3b2c" stroke-width="2.5" stroke-linecap="round" opacity="0.45">
+            <path d="M150 120 q 12 -12 24 0 q 12 -12 24 0"/>
+            <path d="M235 150 q 9 -9 18 0 q 9 -9 18 0"/>
+            <path d="M1150 108 q 12 -12 24 0 q 12 -12 24 0"/>
+          </g>
+
+          <!-- far hills -->
+          <path data-parallax="0.04" fill="url(#hills1)" d="M0 400 C 220 330 380 380 560 355 C 760 328 980 372 1180 348 C 1320 332 1400 356 1440 350 L1440 600 L0 600 Z"/>
+          <!-- distant temple on the far hills -->
+          <g data-parallax="0.05"><use href="#dagoba" fill="#276f57" transform="translate(1084 352) scale(0.6)"/></g>
+
+          <!-- Sigiriya rock fortress -->
+          <path data-parallax="0.07" fill="#1e6a52" d="M232 470 C 228 350 236 235 258 193 C 268 173 286 165 306 168 C 330 171 346 202 352 255 C 360 345 362 408 366 470 Z"/>
+
+          <!-- mid hills (tea country) -->
+          <path data-parallax="0.11" fill="url(#hills2)" d="M0 470 C 260 405 440 455 660 435 C 920 408 1100 465 1300 445 C 1370 438 1420 450 1440 446 L1440 600 L0 600 Z"/>
+          <!-- prominent hilltop dagoba temple -->
+          <g data-parallax="0.13"><use href="#dagoba" fill="#15543f" transform="translate(1120 468) scale(1)"/></g>
+
+          <!-- near ridge -->
+          <path data-parallax="0.17" fill="#0d4a39" d="M0 520 C 300 475 520 520 760 505 C 1020 488 1240 525 1440 508 L1440 600 L0 600 Z"/>
+
+          <!-- foreground: ground, palms & elephant -->
+          <g data-parallax="0.24" fill="#07301f">
+            <path d="M0 560 C 300 535 560 560 820 548 C 1080 536 1260 560 1440 548 L1440 600 L0 600 Z"/>
+            <use href="#palm" transform="translate(110 560) scale(0.85)"/>
+            <use href="#palm" transform="translate(196 566) scale(1.1)"/>
+            <use href="#elephant" transform="translate(950 556) scale(1.05)"/>
+            <use href="#palm" transform="translate(1300 560) scale(0.95)"/>
+            <use href="#palm" transform="translate(1372 566) scale(1.15)"/>
+          </g>
+        </svg>
+        <!-- floating particles -->
+        <div class="hero__particles" data-particles></div>
+      </div>
+
+      <div class="hero__content">
+        <p class="hero__eyebrow reveal" data-hover><span class="dot"></span>The Pearl of the Indian Ocean</p>
+        <h1 class="hero__title">
+          <span class="line"><span data-split>Fall in love</span></span>
+          <span class="line"><span data-split>with</span> <em class="grad" data-split>Sri&nbsp;Lanka</em></span>
+        </h1>
+        <p class="hero__lead reveal">Ancient kingdoms, misty tea hills, wild leopards and golden coastlines —
+          curated into one unforgettable journey by <strong>Ishan Jayawickrama</strong> and a team of local storytellers.</p>
+        <div class="hero__actions reveal">
+          <a href="#experiences" class="btn btn--solid" data-magnetic data-hover>Explore experiences</a>
+          <a href="#contact" class="btn btn--ghost" data-hover>Start planning →</a>
+        </div>
+        <div class="hero__meta reveal">
+          <div><strong data-count="15">0</strong><span>Years guiding</span></div>
+          <div><strong data-count="8">0</strong><span>UNESCO sites</span></div>
+          <div><strong data-count="4200">0</strong><span>Happy travellers</span></div>
+          <div><strong data-count="49">0</strong><span>Signature routes</span></div>
+        </div>
+      </div>
+      <a href="#discover" class="hero__scroll" data-hover aria-label="Scroll down">
+        <span></span>scroll
+      </a>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" data-marquee>
+        <span>Sigiriya Rock Fortress</span><i>✦</i><span>Ella & the Nine Arch Bridge</span><i>✦</i>
+        <span>Yala Leopard Safari</span><i>✦</i><span>Galle Dutch Fort</span><i>✦</i>
+        <span>Kandy Temple of the Tooth</span><i>✦</i><span>Mirissa Whale Watching</span><i>✦</i>
+        <span>Ceylon Tea Trails</span><i>✦</i><span>Anuradhapura</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ===== Discover / Why Sri Lanka ===== -->
+    <section class="discover section" id="discover">
+      <div class="section__head">
+        <p class="kicker reveal">Why Sri Lanka</p>
+        <h2 class="reveal">An entire world, wrapped in one island</h2>
+        <p class="section__intro reveal">In a single day you can climb a 5th-century sky-palace at dawn, sip
+          hand-picked Ceylon tea in the clouds by noon, and watch the sun melt into the ocean beside blue whales.
+          Few places on earth pack so much wonder into so little distance.</p>
+      </div>
+
+      <div class="discover__grid">
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🛕</div>
+          <h3>2,500 years of culture</h3>
+          <p>Sacred cities, cave temples and living rituals — a heritage older than most nations on the map.</p>
+        </article>
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🐆</div>
+          <h3>Wild & rare</h3>
+          <p>The best place on earth to see leopards and blue whales, plus elephants gathering in their hundreds.</p>
+        </article>
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🍃</div>
+          <h3>Hills of tea</h3>
+          <p>Emerald plantations, colonial railways and cool mountain air in the world-famous highlands.</p>
+        </article>
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🏖️</div>
+          <h3>1,340 km of coast</h3>
+          <p>Surf, snorkel or simply unwind on some of Asia's most beautiful and uncrowded beaches.</p>
+        </article>
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🍛</div>
+          <h3>Flavours to remember</h3>
+          <p>Rice & curry, hoppers, kottu and spice-garden feasts — a cuisine travellers dream about long after.</p>
+        </article>
+        <article class="feature reveal" data-tilt>
+          <div class="feature__icon">🤝</div>
+          <h3>The warmest welcome</h3>
+          <p>“Ayubowan.” Sri Lankan hospitality is legendary — you arrive a guest and leave as family.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Experiences ===== -->
+    <section class="experiences section" id="experiences">
+      <div class="section__head">
+        <p class="kicker reveal">Sample experiences</p>
+        <h2 class="reveal">Handpicked moments, crafted around you</h2>
+        <p class="section__intro reveal">Every journey we build is bespoke — but these signature experiences show
+          the kind of magic we weave in. Mix, match and make them yours.</p>
+      </div>
+
+      <div class="cards">
+        <!-- card -->
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Climbing Sigiriya rock fortress at sunrise"
+              src="https://images.unsplash.com/photo-1506905925346-21bda4d32df4?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Culture</span>
+          </div>
+          <div class="card__body">
+            <h3>Sunrise on Sigiriya</h3>
+            <p>Beat the crowds and the heat — climb the Lion Rock as the mist lifts over the jungle, with a
+              historian at your side telling tales of sky-palaces and frescoed maidens.</p>
+            <span class="card__meta">Half day · Cultural Triangle</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Leopard safari in Yala National Park"
+              src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Wildlife</span>
+          </div>
+          <div class="card__body">
+            <h3>Leopards of Yala</h3>
+            <p>Rise before dawn for a private 4×4 safari through Yala — home to the highest leopard density on
+              earth — alongside elephants, sloth bears and painted storks.</p>
+            <span class="card__meta">Full day · Southern wilds</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Tea country train ride to Ella"
+              src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Scenic rail</span>
+          </div>
+          <div class="card__body">
+            <h3>The Blue Train to Ella</h3>
+            <p>Ride one of the world's most beautiful railways through emerald tea estates, tunnels and the iconic
+              Nine Arch Bridge — window open, feet up, tea in hand.</p>
+            <span class="card__meta">Half day · Hill Country</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Whale watching off Mirissa"
+              src="https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Ocean</span>
+          </div>
+          <div class="card__body">
+            <h3>Blue whales off Mirissa</h3>
+            <p>Sail into the deep blue to meet the largest animal to ever live. Spinner dolphins escort the boat as
+              the southern coastline shrinks behind you.</p>
+            <span class="card__meta">Morning · South Coast</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Galle Fort at golden hour"
+              src="https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Coastal town</span>
+          </div>
+          <div class="card__body">
+            <h3>Golden hour in Galle</h3>
+            <p>Wander the ramparts of a 400-year-old Dutch fort, duck into artisan boutiques and cafés, then watch
+              the sun sink from the lighthouse walls.</p>
+            <span class="card__meta">Evening · South Coast</span>
+          </div>
+        </article>
+
+        <article class="card reveal" data-tilt data-hover>
+          <div class="card__media">
+            <img loading="lazy" alt="Spice garden and Sri Lankan cooking class"
+              src="https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=900&q=70"
+              onerror="this.closest('.card__media').classList.add('is-fallback')" />
+            <span class="card__tag">Food</span>
+          </div>
+          <div class="card__body">
+            <h3>Spice & curry table</h3>
+            <p>Forage through a spice garden, then cook a full Sri Lankan rice-and-curry feast with a village family —
+              hoppers, sambols and all.</p>
+            <span class="card__meta">Half day · Countryside</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Destinations gallery ===== -->
+    <section class="destinations section" id="destinations">
+      <div class="section__head">
+        <p class="kicker reveal">Destinations</p>
+        <h2 class="reveal">One island, a thousand postcards</h2>
+        <p class="section__intro reveal">Hover to explore a few of the places your journey could take you.</p>
+      </div>
+
+      <div class="gallery">
+        <figure class="gallery__item gallery__item--tall reveal" data-hover>
+          <img loading="lazy" alt="Ella hill country"
+            src="https://images.unsplash.com/photo-1426604966848-d7adac402bff?auto=format&fit=crop&w=800&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Ella</span><small>Hill Country</small></figcaption>
+        </figure>
+        <figure class="gallery__item reveal" data-hover>
+          <img loading="lazy" alt="Southern beaches"
+            src="https://images.unsplash.com/photo-1505228395891-9a51e7e86bf6?auto=format&fit=crop&w=800&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Unawatuna</span><small>South Coast</small></figcaption>
+        </figure>
+        <figure class="gallery__item reveal" data-hover>
+          <img loading="lazy" alt="Kandy lake and temple"
+            src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?auto=format&fit=crop&w=800&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Kandy</span><small>Cultural Capital</small></figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--wide reveal" data-hover>
+          <img loading="lazy" alt="Sigiriya rock and gardens"
+            src="https://images.unsplash.com/photo-1585116938581-9c2eaa1f8b23?auto=format&fit=crop&w=1100&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Sigiriya</span><small>Cultural Triangle</small></figcaption>
+        </figure>
+        <figure class="gallery__item reveal" data-hover>
+          <img loading="lazy" alt="Elephants gathering"
+            src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?auto=format&fit=crop&w=800&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Minneriya</span><small>The Gathering</small></figcaption>
+        </figure>
+        <figure class="gallery__item gallery__item--tall reveal" data-hover>
+          <img loading="lazy" alt="Tea pickers in the highlands"
+            src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?auto=format&fit=crop&w=800&q=70"
+            onerror="this.parentElement.classList.add('is-fallback')" />
+          <figcaption><span>Nuwara Eliya</span><small>Tea Estates</small></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== Signature journeys ===== -->
+    <section class="journeys section" id="journeys">
+      <div class="section__head">
+        <p class="kicker reveal">Signature journeys</p>
+        <h2 class="reveal">Ready-made routes, endlessly adaptable</h2>
+        <p class="section__intro reveal">Not sure where to start? Begin with one of our most-loved itineraries —
+          then we'll tailor every day to your pace, taste and budget.</p>
+      </div>
+
+      <div class="journeys__list">
+        <article class="journey reveal" data-hover>
+          <div class="journey__num">01</div>
+          <div class="journey__info">
+            <h3>The Classic Sri Lanka</h3>
+            <p>Cultural Triangle, Kandy, tea country and the southern beaches — the essential first taste of the island.</p>
+            <ul class="journey__tags"><li>10 days</li><li>Culture + Beach</li><li>Easy pace</li></ul>
+          </div>
+          <div class="journey__price"><small>from</small> $1,450 <span>/ person</span></div>
+        </article>
+        <article class="journey reveal" data-hover>
+          <div class="journey__num">02</div>
+          <div class="journey__info">
+            <h3>Wild Sri Lanka</h3>
+            <p>Leopards in Yala, elephants at Minneriya, whales off Mirissa and a rainforest night in Sinharaja.</p>
+            <ul class="journey__tags"><li>8 days</li><li>Wildlife</li><li>Small group</li></ul>
+          </div>
+          <div class="journey__price"><small>from</small> $1,690 <span>/ person</span></div>
+        </article>
+        <article class="journey reveal" data-hover>
+          <div class="journey__num">03</div>
+          <div class="journey__info">
+            <h3>Honeymoon in the Clouds</h3>
+            <p>Boutique tea bungalows, private dinners, spa rituals and a barefoot finale on a secluded beach.</p>
+            <ul class="journey__tags"><li>12 days</li><li>Romance</li><li>Luxury</li></ul>
+          </div>
+          <div class="journey__price"><small>from</small> $2,980 <span>/ person</span></div>
+        </article>
+        <article class="journey reveal" data-hover>
+          <div class="journey__num">04</div>
+          <div class="journey__info">
+            <h3>Surf, Sun & Slow Days</h3>
+            <p>Chase point-breaks from Weligama to Arugam Bay with plenty of hammock time in between.</p>
+            <ul class="journey__tags"><li>9 days</li><li>Adventure</li><li>Coastal</li></ul>
+          </div>
+          <div class="journey__price"><small>from</small> $1,280 <span>/ person</span></div>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== Testimonials ===== -->
+    <section class="voices section" id="voices">
+      <div class="section__head">
+        <p class="kicker reveal">Traveller voices</p>
+        <h2 class="reveal">Stories from the people we've guided</h2>
+      </div>
+
+      <div class="voices__stage" data-slider>
+        <div class="voices__track" data-slider-track>
+          <blockquote class="voice">
+            <p>“Ishan didn't sell us a tour — he gave us a country. Every driver, guide and homestay felt hand-picked
+              for <em>us</em>. The Yala safari left our kids speechless, and so did us.”</p>
+            <footer><img src="https://i.pravatar.cc/100?img=12" alt="" onerror="this.style.display='none'" />
+              <span><strong>The Bennett Family</strong>United Kingdom · 10-day journey</span></footer>
+          </blockquote>
+          <blockquote class="voice">
+            <p>“We've travelled a lot, and this was the most seamless trip we've ever had. Whales in the morning,
+              tea hills by night, and someone always one step ahead making it effortless.”</p>
+            <footer><img src="https://i.pravatar.cc/100?img=32" alt="" onerror="this.style.display='none'" />
+              <span><strong>Sofia &amp; Marco</strong>Italy · Honeymoon</span></footer>
+          </blockquote>
+          <blockquote class="voice">
+            <p>“As a solo traveller I felt safe, welcomed and endlessly cared for. Ishan's team knows Sri Lanka the way
+              only locals can — the hidden beaches, the best kottu, the quiet temples.”</p>
+            <footer><img src="https://i.pravatar.cc/100?img=45" alt="" onerror="this.style.display='none'" />
+              <span><strong>Amara O.</strong>Australia · 2 weeks</span></footer>
+          </blockquote>
+          <blockquote class="voice">
+            <p>“From the first email to the airport farewell, everything was personal and warm. We came for a holiday
+              and left with friends. We are already planning our return.”</p>
+            <footer><img src="https://i.pravatar.cc/100?img=59" alt="" onerror="this.style.display='none'" />
+              <span><strong>The Tanaka Group</strong>Japan · Private tour</span></footer>
+          </blockquote>
+        </div>
+        <div class="voices__nav">
+          <button data-slider-prev aria-label="Previous" data-hover>←</button>
+          <div class="voices__dots" data-slider-dots></div>
+          <button data-slider-next aria-label="Next" data-hover>→</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Contact ===== -->
+    <section class="contact section" id="contact">
+      <div class="contact__grid">
+        <div class="contact__intro">
+          <p class="kicker reveal">Let's talk</p>
+          <h2 class="reveal">Tell us your dream trip.<br />We'll handle the rest.</h2>
+          <p class="section__intro reveal">Share a few details and Ishan will personally reply within 24 hours with
+            ideas and a no-obligation quote. No call centres, no bots — just a local expert who loves this island.</p>
+
+          <ul class="contact__info reveal">
+            <li><span>✉️</span><a href="mailto:hello@ishanjourneys.lk" data-hover>hello@ishanjourneys.lk</a></li>
+            <li><span>📞</span><a href="tel:+94770000000" data-hover>+94 77 000 0000</a></li>
+            <li><span>💬</span><a href="https://wa.me/94770000000" data-hover>WhatsApp us anytime</a></li>
+            <li><span>📍</span>Colombo, Sri Lanka · Open worldwide</li>
+          </ul>
+        </div>
+
+        <form class="form reveal" data-form novalidate>
+          <div class="form__row">
+            <label class="field">
+              <span>Your name</span>
+              <input type="text" name="name" required placeholder="Jane Traveller" />
+            </label>
+            <label class="field">
+              <span>Email</span>
+              <input type="email" name="email" required placeholder="jane@email.com" />
+            </label>
+          </div>
+          <div class="form__row">
+            <label class="field">
+              <span>Travellers</span>
+              <input type="number" name="travellers" min="1" value="2" />
+            </label>
+            <label class="field">
+              <span>Approx. travel dates</span>
+              <input type="text" name="dates" placeholder="e.g. December 2026" />
+            </label>
+          </div>
+          <label class="field">
+            <span>What kind of trip are you dreaming of?</span>
+            <div class="chips" data-chips>
+              <button type="button" class="chip" data-chip>Culture</button>
+              <button type="button" class="chip" data-chip>Wildlife</button>
+              <button type="button" class="chip" data-chip>Beaches</button>
+              <button type="button" class="chip" data-chip>Honeymoon</button>
+              <button type="button" class="chip" data-chip>Family</button>
+              <button type="button" class="chip" data-chip>Adventure</button>
+              <button type="button" class="chip" data-chip>Wellness</button>
+            </div>
+          </label>
+          <label class="field">
+            <span>Tell us more</span>
+            <textarea name="message" rows="4" placeholder="Anything you'd love to see or do in Sri Lanka..."></textarea>
+          </label>
+          <button type="submit" class="btn btn--solid btn--full" data-magnetic data-hover>Send my enquiry</button>
+          <p class="form__note" data-form-note></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer">
+    <div class="footer__wave" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none"><path d="M0 60 C 240 10 480 110 720 60 C 960 10 1200 110 1440 60 L1440 120 L0 120 Z"/></svg>
+    </div>
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <span class="nav__leaf">🌿</span>
+        <div>
+          <strong>Ishan Jayawickrama's Tourism Business</strong>
+          <p>Bespoke inbound journeys across Sri Lanka, crafted by local hearts.</p>
+        </div>
+      </div>
+      <nav class="footer__links">
+        <a href="#experiences" data-hover>Experiences</a>
+        <a href="#destinations" data-hover>Destinations</a>
+        <a href="#journeys" data-hover>Journeys</a>
+        <a href="#contact" data-hover>Contact</a>
+      </nav>
+      <div class="footer__social">
+        <a href="#" data-hover aria-label="Instagram">Instagram</a>
+        <a href="#" data-hover aria-label="Facebook">Facebook</a>
+        <a href="#" data-hover aria-label="YouTube">YouTube</a>
+      </div>
+    </div>
+    <div class="footer__base">
+      <p>© <span data-year>2026</span> Ishan Jayawickrama's Tourism Business · Made with 🌴 in Sri Lanka</p>
+      <p>Ayubowan — thank you for dreaming of our island.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
